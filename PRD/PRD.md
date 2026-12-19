@@ -3,7 +3,7 @@
 | Atribut | Detail |
 |---|---|
 | **Nama Produk** | DompetKu |
-| **Versi** | v1.0 (MVP) |
+| **Versi** | v2.0 (MVP) |
 | **Pemilik Proyek** | Muhammad Mahlayan (NPM: 264311049 / Kelas: 1B/TRPL) |
 | **Status** | Draft Siap Eksekusi |
 | **Tanggal** | 19 Desember 2026 |
