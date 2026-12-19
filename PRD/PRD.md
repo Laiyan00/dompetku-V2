@@ -1,4 +1,4 @@
-# Product Requirements Document (PRD) — DompetKu
+# Product Requirements Document (PRD) — DompetKu-V2
 
 | Atribut | Detail |
 |---|---|
